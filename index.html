@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Clock &amp; Countdown</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="petals" aria-hidden="true">
+    <span class="petal"></span>
+    <span class="petal"></span>
+    <span class="petal"></span>
+    <span class="petal"></span>
+    <span class="petal"></span>
+    <span class="petal"></span>
+    <span class="petal"></span>
+    <span class="petal"></span>
+  </div>
+
+  <main class="app">
+    <section class="card">
+      <p class="label">Current time</p>
+      <p id="clock" class="clock">00:00:00</p>
+      <p id="date" class="date"></p>
+      <button id="format-toggle" class="format-toggle" type="button">
+        Use 12-hour clock
+      </button>
+    </section>
+
+    <section class="card">
+      <p class="label">Countdown to New Year</p>
+      <div class="countdown" id="countdown">
+        <div class="unit">
+          <span id="days" class="number">00</span>
+          <span class="unit-label">Days</span>
+        </div>
+        <div class="unit">
+          <span id="hours" class="number">00</span>
+          <span class="unit-label">Hours</span>
+        </div>
+        <div class="unit">
+          <span id="minutes" class="number">00</span>
+          <span class="unit-label">Minutes</span>
+        </div>
+        <div class="unit">
+          <span id="seconds" class="number">00</span>
+          <span class="unit-label">Seconds</span>
+        </div>
+      </div>
+      <p id="new-year" class="new-year"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
